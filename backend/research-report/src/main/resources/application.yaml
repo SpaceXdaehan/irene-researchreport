@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: research-report
+  datasource:
+    url: jdbc:postgresql://localhost:5432/research-report
+    username: postgres
+    password: 1234
+    mybatis:
+      mapper-locations: classpath:mapper/**/*.xml
+      type-aliases-package: com.research-report.domain
+
+  server:
+    port: 8080
